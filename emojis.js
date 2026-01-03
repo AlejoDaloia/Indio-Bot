@@ -1,0 +1,7 @@
+module.exports = {
+  RISA: "<:kjjjjj:1435703458434121798>",
+  TRISTE: "<:troste:1410780116795002980>",
+  AFECTO: "<:abrazo:1429142532436131880>",
+  PENASTIVO: "<:ralfi:1417571457340543209>",
+  NOLOSONIE: "<:nolosonieeee:1411009391397703881>"
+};
