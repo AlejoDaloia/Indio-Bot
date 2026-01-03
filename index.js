@@ -15,15 +15,13 @@ const client = new Client({
 const PREFIX = process.env.PREFIX || "!";
 
 client.once("ready", () => {
-  console.log(`🤖 Bot conectado como ${client.user.tag}`);
+  console.log(`Bot conectado como ${client.user.tag}`);
 });
 
+//esto es para verificar el comando !
 client.on("messageCreate", async message => {
   if (message.author.bot) return;
 
-  /* ============
-     COMANDOS
-     ============ */
   if (message.content.startsWith(PREFIX)) {
     const args = message.content.slice(PREFIX.length).trim().split(/ +/);
     const command = args.shift().toLowerCase();
@@ -40,9 +38,7 @@ client.on("messageCreate", async message => {
     return;
   }
 
-  /* ============
-     IA PERSONAJE
-     ============ */
+  //esto es discord
   if (message.mentions.has(client.user)) {
     try {
       await message.channel.sendTyping();
